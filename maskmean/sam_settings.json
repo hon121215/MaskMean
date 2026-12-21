@@ -1,0 +1,60 @@
+{
+  "seed": 42,
+  "points_per_batch": 32,
+  "settings": {
+    "h32": {
+      "model_type": "vit_h",
+      "points_per_side": 32,
+      "pred_iou_thresh": 0.88,
+      "stability_score_thresh": 0.95
+    },
+    "h16": {
+      "model_type": "vit_h",
+      "points_per_side": 16,
+      "pred_iou_thresh": 0.88,
+      "stability_score_thresh": 0.95
+    },
+    "h64": {
+      "model_type": "vit_h",
+      "points_per_side": 64,
+      "pred_iou_thresh": 0.88,
+      "stability_score_thresh": 0.95
+    },
+    "h_iou84": {
+      "model_type": "vit_h",
+      "points_per_side": 32,
+      "pred_iou_thresh": 0.84,
+      "stability_score_thresh": 0.95
+    },
+    "h_iou92": {
+      "model_type": "vit_h",
+      "points_per_side": 32,
+      "pred_iou_thresh": 0.92,
+      "stability_score_thresh": 0.95
+    },
+    "h_stab90": {
+      "model_type": "vit_h",
+      "points_per_side": 32,
+      "pred_iou_thresh": 0.88,
+      "stability_score_thresh": 0.9
+    },
+    "h_stab98": {
+      "model_type": "vit_h",
+      "points_per_side": 32,
+      "pred_iou_thresh": 0.88,
+      "stability_score_thresh": 0.98
+    },
+    "sam_b": {
+      "model_type": "vit_b",
+      "points_per_side": 32,
+      "pred_iou_thresh": 0.88,
+      "stability_score_thresh": 0.95
+    },
+    "mobile": {
+      "model_type": "vit_t",
+      "points_per_side": 32,
+      "pred_iou_thresh": 0.88,
+      "stability_score_thresh": 0.95
+    }
+  }
+}

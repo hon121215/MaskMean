@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "maskmean"
+version = "0.1.0"
+description = "Mask-wise score averaging and diagnostics for road anomaly segmentation"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24,<2"]
+
+[project.optional-dependencies]
+plots = ["matplotlib>=3.7,<3.10"]
+vision = ["Pillow>=10", "opencv-python-headless>=4.9,<4.12", "scikit-image>=0.22,<0.25"]
+[project.scripts]
+maskmean = "maskmean.__main__:main"
+
+[tool.setuptools]
+packages = ["maskmean"]
+
+[tool.setuptools.package-data]
+maskmean = ["sam_settings.json"]
+
+[tool.ruff]
+line-length = 96

@@ -1,0 +1,2 @@
+provider,method,n_images,n_measurements,median_total_s,p95_total_s,peak_allocated_GiB,peak_reserved_GiB
+rba,ugains,12,36,0.8570608014706522,1.0323054982291069,6.4127020835876465,9.318359375

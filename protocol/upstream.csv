@@ -1,0 +1,13 @@
+repository,origin,commit
+Mask2Anomaly,https://github.com/shyam671/Mask2Anomaly-Unmasking-Anomalies-in-Road-Scene-Segmentation.git,5c84283281eeed95b4cf0c7e1287795309c7fd9e
+RbA,https://github.com/NazirNayal8/RbA.git,cf263d54197822f6d353e10d1e197f6767c9db7f
+UNO,https://github.com/matejgrcic/Open-set-M2F.git,1269a3e506291f4c812c54fc171571d125fc34e7
+UEM,https://github.com/NazirNayal8/UEM-likelihood-ratio.git,1d76b9dc75bc40fb8319e6a1c648ca57d4473689
+UGainS,https://github.com/kumuji/ugains.git,82c0c6dee0e5f264316afc154fcbc5fb9e228b9d
+MobileSAM,https://github.com/ChaoningZhang/MobileSAM.git,f706ad9c4eb7f219c00d9050e46328518ffb65d2
+FlowCLAS,https://github.com/trailab/FlowCLAS.git,e1b00612e40417cccccc478e79a4b92aab8273bf
+SAM,https://github.com/facebookresearch/segment-anything.git,dca509fe793f601edb92606367a655c15ac00fdf
+POS,https://github.com/MengfeiD/PanOoS.git,c501af6cea0934615e6acde5f02e4045363bad7a
+DINOv2-FlowCLAS,https://github.com/facebookresearch/dinov2.git,1e7a59b13d201a0a79e0bdd0109d12650cfa4b69
+SAM2,https://github.com/facebookresearch/sam2.git,2b90b9f5ceec907a1c18123530e92e794ad901a4
+Detectron2,https://github.com/facebookresearch/detectron2.git,a2f4a8771ab77e8411c26b27f24f9489a28a2453
